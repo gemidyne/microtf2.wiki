@@ -1,1 +1,1 @@
-MicroTF2 is a project presented by GEMINI Developments - http://gemini.software/
+MicroTF2 is a project developed by GEMINI Developments. For more information, visit http://gemini.software/
