@@ -1,1 +1,1 @@
-MicroTF2 is a project developed by GEMINI Developments. For more information, visit http://gemini.software/
+WarioWare REDUX is a project brought to you by Gemidyne Softworks. For more information, visit https://www.gemidyne.com/warioware
