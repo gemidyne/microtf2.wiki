@@ -1,1 +1,1 @@
-Welcome to the microtf2 wiki!
+Welcome to the gamemode's wiki! Choose a page on the right side.
