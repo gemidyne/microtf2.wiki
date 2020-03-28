@@ -7,6 +7,7 @@ These console variables are typically what server operators should modify:
 | mtf2_maxrounds| boolean | 0 - 999 |Sets the maximum rounds to be played. Setting 0 will result in no limit, however this is not recommended.|
 | mtf2_intermission_enabled | integer | 0 or 1 | Controls whether or not intermission is to be held half way through the maximum round count. Having Intermission enabled assumes you have a intermission integration enabled - for example the SourceMod Mapchooser integration. |
 | mtf2_bonuspoints | boolean | 0 or 1 | Controls whether or not minigames should have a bonus point. For example, being the first person to answer a maths question would result in the player getting an extra point, as well as a point for succeeding. |
+| mtf2_cosmetics_enabled | boolean | 0 or 1 | Allows cosmetics to be worn by players. NOTE: This mode is explicitly not supported and may cause visual bugs and possible server lag spikes. Added in v3.1.0. |
 
 ### Debug ConVars
 There are some console variables useful for debugging the gamemode:
