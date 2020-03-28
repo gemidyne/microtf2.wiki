@@ -14,4 +14,4 @@ There are some console variables useful for debugging the gamemode:
 | ------------- |:-------------:| -----| - | 
 | mtf2_debug_forceminigame| integer | 0 - maximum minigame count | Forces a minigame to always be played. If 0, no minigame will be forced. |
 | mtf2_debug_forcebossgame | integer | 0 - maximum bossgame count | Forces a bossgame to always be played. If 0, no bossgame will be forced. |
-| mtf2_debug_forcebossgamethreshold | int | 0 - 75 | Forces a threshold to always be played. If 0, no bossgame will be forced. |
+| mtf2_debug_forcebossgamethreshold | integer | 0 - 75 | Forces a threshold to always be played. If 0, no bossgame will be forced. |
