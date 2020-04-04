@@ -13,6 +13,6 @@ These console variables are typically what server operators should modify:
 There are some console variables useful for debugging the gamemode:
 | ConVar        | Type          | Values | Description | 
 | ------------- |:-------------:| -----| - | 
-| mtf2_debug_forceminigame| integer | 0 - maximum minigame count | Forces a minigame to always be played. If 0, no minigame will be forced. |
-| mtf2_debug_forcebossgame | integer | 0 - maximum bossgame count | Forces a bossgame to always be played. If 0, no bossgame will be forced. |
+| mtf2_debug_forceminigame| integer | 0 - maximum minigame count | Forces a minigame to always be played. If 0, no minigame will be forced. Refer to https://github.com/gemidyne/microtf2/blob/master/src/data/microtf2/Minigames.txt for minigame IDs. |
+| mtf2_debug_forcebossgame | integer | 0 - maximum bossgame count | Forces a bossgame to always be played. If 0, no bossgame will be forced. Refer to https://github.com/gemidyne/microtf2/blob/master/src/data/microtf2/Bossgames.txt for bossgame IDs. |
 | mtf2_debug_forcebossgamethreshold | integer | 0 - 75 | Forces a threshold to always be played. If 0, no bossgame will be forced. |
