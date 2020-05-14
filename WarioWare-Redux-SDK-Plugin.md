@@ -2,9 +2,9 @@ The WWR SDK plugin was created for developer use and facilitates the following f
 
 * Precalculate the lengths/durations of background music used in minigames and gamemodes.
 
-The plugin is NOT intended to be included on public servers, and is only needed if you are wanting to add your own gamemodes or minigames to the plugin.
+The plugin is NOT intended to be included on public servers, and is only needed if you are wanting to add your own gamemodes or microgames to the plugin.
 
-To compile and/or run the plugin, the soundlib extension is required.
+To compile and/or run the SDK plugin, the soundlib extension is required.
 
 ### Precalculating gamemode/minigame BGM lengths
 
