@@ -1,7 +1,7 @@
 Thank you for your interest in running Microgames in TF2 on your game server! 
 This guide will assist you step by step in setting up the gamemode to run.
 
-### Before be begin
+### Preparing your gameserver 
 Please be aware that this gamemode will only work for Team Fortress 2 servers - a version of the gamemode for other Source Engine games is not planned or supported by gemidyne.
 
 This guide assumes you have already installed MetaMod:Source and SourceMod (at least version 1.10).
@@ -9,7 +9,7 @@ This guide assumes you have already installed MetaMod:Source and SourceMod (at l
 ***
 
 
-### Prerequisites
+### Installing prerequisites
 The first step of the installation is to ensure that the gamemode's dependencies are installed. The following extensions / plugins must be installed and running in order to boot the gamemode:
 
 * **SteamTools**: Required for changing the game description in the server browser. Download & install the latest release from: https://forums.alliedmods.net/showthread.php?t=170630
@@ -23,7 +23,7 @@ Once these have been installed and you see no errors in your SourceMod server er
 ***
 
 
-### Part 1: Getting the latest version of the gamemode
+### Getting the latest version of the gamemode & installing the map BSP file
 Navigate to https://github.com/gemidyne/microtf2/releases/latest. Download the warioware zip file and the BSP file to a folder on your computer.
 
 Once downloaded, copy the BSP file to your gameserver's tf/maps folder.
@@ -35,7 +35,7 @@ The gamemode's BSP map file contains all the sounds, textures and custom models 
 
 ***
 
-### Part 2: Installing the gamemode plugin & data files
+###  Installing the gamemode plugin & data files
 With the gamemode's map (BSP file) installed onto your game server, you now need to install the SourceMod plugin and it's data files.
 
 Using the zip file you downloaded in the previous step, extract that to a new folder on your computer.
