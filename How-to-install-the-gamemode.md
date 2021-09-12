@@ -49,7 +49,7 @@ If you see no errors after the server has restarted, then change the map to the 
 
 ***
 
-### Help & Support
+## Help & Support
 
 If you have issues running the gamemode, the first place to check is your tf/addons/sourcemod/logs folder on the gameserver.
 
