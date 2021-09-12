@@ -1,4 +1,4 @@
-## Thank you for your interest in running Microgames in TF2 on your game server! 
+Thank you for your interest in running Microgames in TF2 on your game server! 
 This guide will assist you step by step in setting up the gamemode to run.
 
 ### Before be begin
