@@ -12,7 +12,10 @@ This guide assumes you have already installed MetaMod:Source and SourceMod (at l
 ### Installing prerequisites
 The first step of the installation is to ensure that the gamemode's dependencies are installed. The following extensions / plugins must be installed and running in order to boot the gamemode:
 
-* **SteamWorks**: Required for changing the game description in the server browser. AM Thread: https://forums.alliedmods.net/showthread.php?t=229556 (Builds available at https://github.com/KyleSanderson/SteamWorks/releases for Mac/Linux and https://github.com/hexa-core-eu/SteamWorks/releases for Windows)
+* **SteamWorks**: Required for changing the game description in the server browser. 
+  * AM Thread: https://forums.alliedmods.net/showthread.php?t=229556 
+  * Mac & Linux builds available at: https://github.com/KyleSanderson/SteamWorks/releases
+  * Windows builds available at: https://github.com/hexa-core-eu/SteamWorks/releases
 * **TF2Items**: Download & follow the instructions at: https://forums.alliedmods.net/showthread.php?t=115100
 * **TF2Attributes**: Required for weapons given by the gamemode. Download and install the latest release from: https://github.com/FlaminSarge/tf2attributes/releases/latest
 * **TFEconData**: Required for weapons given by the gamemode. Download and install the latest release: https://github.com/nosoop/SM-TFEconData
