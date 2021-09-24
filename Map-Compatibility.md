@@ -1,6 +1,6 @@
 This wiki page will detail which versions of the plugin are compatible with which maps. 
 
-As of plugin version 5.2.0, maps can have their own asset versions. This means that maps will have their sounds specifically implemented for a specific plugin version and will not be backwards compatible. 
+As of plugin version 5.2.0, maps can have their own asset versions. This means that maps will have their sounds specifically implemented for a specific plugin version and may not be compatible with other versions. 
 
 This page will be updated whenever a new release is created. 
 
