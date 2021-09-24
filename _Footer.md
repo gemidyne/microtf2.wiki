@@ -1,1 +1,1 @@
-WarioWare REDUX is a project brought to you by Gemidyne Softworks. For more information, visit https://www.gemidyne.com/warioware
+Microgames in Team Fortress 2 is a project brought to you by Gemidyne. For more information, visit https://www.gemidyne.com/microtf2
