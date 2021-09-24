@@ -1,8 +1,10 @@
-This wiki page will detail which versions of the plugin are compatible with which maps. As of plugin version 5.2.0, maps can have their own asset versions. This means that maps will have their sounds specifically implemented for a specific plugin version and will not be backwards compatible. 
+This wiki page will detail which versions of the plugin are compatible with which maps. 
+
+As of plugin version 5.2.0, maps can have their own asset versions. This means that maps will have their sounds specifically implemented for a specific plugin version and will not be backwards compatible. 
 
 This page will be updated whenever a new release is created. 
 
-| Plugin Versions     	| Map Versions        	| Other notes                	| 
+| Plugin Version     	| Map Version        	| Other notes                	| 
 |---------------------	|---------------------	|----------------------------	|
 | v5.2.0+              	| warioware_redux_v5b 	| (Asset version is "v5_2b") 	|
 | v5.0.0 up to v5.1.0 	| warioware_redux_v5  	|                            	|
