@@ -4,7 +4,7 @@ This guide will assist you step by step in setting up the gamemode to run.
 ### Preparing your gameserver 
 Please be aware that this gamemode will only work for Team Fortress 2 servers - a version of the gamemode for other Source Engine games is not planned or supported by gemidyne.
 
-This guide assumes you have already installed MetaMod:Source and SourceMod (at least version 1.10).
+This guide assumes you have already installed MetaMod:Source and SourceMod (at least version 1.11).
 
 ***
 
