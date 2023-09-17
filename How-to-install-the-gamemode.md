@@ -14,8 +14,7 @@ The first step of the installation is to ensure that the gamemode's dependencies
 
 * **SteamWorks**: Required for changing the game description in the server browser. 
   * AM Thread: https://forums.alliedmods.net/showthread.php?t=229556 
-  * Mac & Linux builds available at: https://github.com/KyleSanderson/SteamWorks/releases
-  * Windows builds available at: https://github.com/hexa-core-eu/SteamWorks/releases
+  * Builds available at: https://github.com/hexa-core-eu/SteamWorks/releases
 * **TF2Items**: Download & follow the instructions at: https://forums.alliedmods.net/showthread.php?t=115100
 * **TF2Attributes**: Required for weapons given by the gamemode. Download and install the latest release from: https://github.com/nosoop/tf2attributes
 * **TFEconData**: Required for weapons given by the gamemode. Download and install the latest release: https://github.com/nosoop/SM-TFEconData
