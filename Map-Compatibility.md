@@ -7,8 +7,8 @@ This page will be updated whenever a new release is created.
 | Plugin Version     	| Map Version        	| Other notes                	| 
 |---------------------	|---------------------	|----------------------------	|
 | v5.2.7 and above      | warioware_redux_v5c 	| (Asset version is "v5_2c") 	|
-| v5.2.0 up to v5.2.6   | warioware_redux_v5b 	| (Asset version is "v5_2b") 	|
-| v5.0.0 up to v5.1.0 	| warioware_redux_v5  	|                            	|
+| v5.2.0 to v5.2.6      | warioware_redux_v5b 	| (Asset version is "v5_2b") 	|
+| v5.0.0 to v5.1.0 	| warioware_redux_v5  	|                            	|
 | v4.x.x              	| warioware_redux_v4  	|                            	|
 |                     	|                     	|                            	|
 
