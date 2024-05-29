@@ -16,7 +16,7 @@ The first step of the installation is to ensure that the gamemode's dependencies
   * AM Thread: https://forums.alliedmods.net/showthread.php?t=229556 
   * Builds available at: https://github.com/hexa-core-eu/SteamWorks/releases
 * **TF2Items**: Download & follow the instructions at: https://forums.alliedmods.net/showthread.php?t=115100
-* **TF2Attributes**: Required for weapons given by the gamemode. Download and install the latest release from: https://github.com/nosoop/tf2attributes
+* **TF2Attributes**: Required for weapons given by the gamemode. Download and install the latest release from: https://github.com/FlaminSarge/tf2attributes/releases/latest
 * **TFEconData**: Required for weapons given by the gamemode. Download and install the latest release: https://github.com/nosoop/SM-TFEconData
 * **(Windows Only) host_timescale_fix**: This plugin fixes an issue with host_timescale on Windows SRCDS installs. This plugin allows the timescale to be changed without serverside cheats being enabled. Download and install from: https://forums.alliedmods.net/showthread.php?t=324264
 
